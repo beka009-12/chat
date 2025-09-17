@@ -17,6 +17,8 @@ export const DirectPage: FC = () => {
   const [message, setMessage] = useState<string>("");
   const { data: users } = useGetUsersMessageQuery();
 
+  console.log("🚀 ~ DirectPage ~ data:", data);
+
   const handleSendMessage = async () => {
     try {
       await sendMessageToUser({
